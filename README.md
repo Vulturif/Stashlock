@@ -24,6 +24,7 @@ Stash-Lock comes in three pieces. Only the first one is required.
 | **`StashLock.exe`** | The app: the vault, the viewer, the rules, credit, the log. | **Yes.** |
 | **`StashLockHost.exe`** | A small helper your browser starts to ask whether the vault is open right now. You never start it yourself and it has no window. | Only for the browser block. Keep it **in the same folder as `StashLock.exe`**. |
 | **The browser extension** (`Stash-Lock-extension.zip`) | Blocks the adult sites in Chrome, Edge, Brave, Opera and Vivaldi while the vault is locked. See [The browser block](#the-browser-block). | Optional, and it doesn't install itself. |
+| **`StashLock.apk`** | The same vault for an Android phone. See [On Android](#on-android). | Only on the phone. |
 
 Just want the vault? `StashLock.exe` is enough. Want the browsers locked too?
 Put all three in one folder and follow [Setting up the extension](#setting-up-the-extension).
@@ -369,6 +370,54 @@ report never contains content or file names from the vault.
 | **A video won't play** | Its format isn't one Windows and the built-in decoders handle. The file stays in the vault. |
 | **An update failed** | Nothing was replaced. Download `StashLock.exe` and `StashLockHost.exe` again from vulturif.com and put them over the old ones. |
 | **Something else broke** | **Help → Report a problem…** |
+
+---
+
+## On Android
+
+`StashLock.apk` is Stash-Lock for Android 10 and newer: its own vault on the
+phone, with the same rules, cooling-off period, credit, log and recovery code
+as on the PC. It is not in the Play Store, which does not take apps made for
+adult content, so it is installed by hand:
+
+1. Open `StashLock.apk` on the phone. Android asks whether your browser or
+   file app may install apps; allow it for this once.
+2. Start Stash-Lock and make a vault. Write the recovery code down, as on the
+   PC: without it, a vault is lost with the phone.
+
+What is different on the phone:
+
+- **The vault lives inside the app.** Uninstalling the app deletes it. Use
+  **Backup…** on the vault tab now and then: it copies the vault, still
+  encrypted, into a folder you choose (Android does not allow Download
+  itself, so make one, for example `Download/Stash-Lock`, or use a memory
+  card). A quiet line on the vault tab reminds you when the last backup is
+  old; the Rules tab sets how old.
+- **Restore from backup** on first start brings a backup back, after a
+  reinstall or on a new phone, with its recovery code. The rules don't travel
+  with it, so everything stays locked for a day, as after a lost rules file
+  on the PC. A backup also opens in the PC app with the same code.
+- **Getting files back out, unencrypted:** during an emergency window (the
+  recovery code), **Export everything…** on the vault tab writes them all
+  into a folder you choose, in the folders they came from, and a long press
+  on a file offers **Export this file…**. Both go into the log, as on the PC.
+- **The vault locks whenever the app leaves the screen.** A window keeps
+  running, and coming back opens the vault again; an emergency window
+  closes. Time away from the app costs no credit.
+- **No screenshots** of Stash-Lock, and no picture of it in the recent-apps
+  list.
+- **Import** a whole folder (and delete the originals, if you like), pick
+  photos and videos, or use **Share → Stash-Lock** from another app. The
+  photo picker hands over no real file names, so those come in numbered.
+- **The browser block** is on the Block tab: a VPN that only answers name
+  lookups, so the listed sites don't load in any browser while no window is
+  open (the same list as the extension, plus your own). Android asks once
+  whether Stash-Lock may run a VPN; turning on "Always-on VPN" for it in
+  Android's VPN settings makes it start with the phone. Switching it off
+  goes into the log. "Private DNS" set to a provider, or a browser with its
+  own secure DNS, gets past it, and the Block tab says so for Private DNS.
+- **Updates** come from vulturif.com, signed like the PC's. The vault tab
+  says when one is out; Android asks once whether Stash-Lock may install it.
 
 ---
 
